@@ -1,5 +1,11 @@
 🎃 Halloween Guardian AI
 
+🎯 Problem Statement
+
+Monitoring environmental and safety conditions manually can be difficult and time-consuming. Important changes in temperature, motion, sound and humidity may go unnoticed, making it harder to identify potential risks quickly.
+
+Halloween Guardian AI addresses this challenge through an interactive sensor monitoring dashboard that uses simulated sensor readings, rule-based risk classification and incident tracking to demonstrate how monitoring systems can support safety awareness and analysis.
+
 AI-Assisted Smart Sensor Monitoring and Incident Analysis Dashboard
 
 📌 Project Overview
