@@ -61,28 +61,28 @@ Halloween Guardian AI
 
 1. Sensor Monitoring Dashboard
 
-"Sensor Monitoring" (screenshots/Sensor%20Monitoring1.png)
+"Sensor Monitoring" (Sensor%20Monitoring1.png)
 
 2. Advanced Sensor Analytics
 
-"Advanced Analytics" (screenshots/Advanced%20Sensor%20Analytics.png)
+"Advanced Analytics" (Advanced%20Sensor%20Analytics.png)
 
 3. Risk Distribution
 
-"Risk Distribution" (screenshots/Risk%20Distribution.png)
+"Risk Distribution" (Risk%20Distribution.png)
 
 4. Incident Records
 
-"Incident Records" (screenshots/Incident%20Records.png)
+"Incident Records" (Incident%20Records.png)
 
 5. Sensor History
 
-"Sensor History" (screenshots/Sensor%20History.png)
+"Sensor History" (Sensor%20History.png)
 
 6. Security Alerts and Guardian AI Analysis
 
-"Security Alerts" (screenshots/Security%20Alerts%20and%20Guardian%20AI%20Analysis.png)
+"Security Alerts" (Security%20Alerts%20and%20Guardian%20AI%20Analysis.png)
 
 7. Incident Report
 
-"Incident Report" (screenshots/Incident%20Report.png)
+"Incident Report" (Incident%20Report.png)
