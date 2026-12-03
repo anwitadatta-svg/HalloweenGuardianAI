@@ -89,3 +89,11 @@ Halloween Guardian AI
 7. Incident Report
 
 ![Incident Report](Incident%20Report.png)
+
+🎥 Project Demo Video
+
+Watch the complete working demonstration of HalloweenGuardianAI:
+
+▶️ [Watch HalloweenGuardianAI Demo on YouTube](https://youtu.be/cVnARCWvxmo?si=tMwrb5z2HyxU-2kn)
+
+This video demonstrates the project's features, functionality, and working application.
