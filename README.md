@@ -46,6 +46,9 @@ pip install -r requirements.txt
 streamlit run app.py
 
 📊 Project Demonstration
+🚀 Live Demo
+
+[Click here to use Halloween Guardian AI](https://bn3edyldc3senqyre4yhnn.streamlit.app)
 
 The application demonstrates sensor monitoring and incident analysis using simulated sensor readings.
 
