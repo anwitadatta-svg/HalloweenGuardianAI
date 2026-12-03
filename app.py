@@ -468,19 +468,18 @@ if not incidents.empty:
     )
 
     st.plotly_chart(fig, use_container_width=True)
-
     st.subheader("Incident Records")
     # Smart Incident Filtering
-st.markdown("### 🔍 Filter Incidents")
+    st.markdown("### 🔍 Filter Incidents")
 
-risk_filter = st.selectbox(
+    risk_filter = st.selectbox(
     "Select Risk Level",
     ["ALL", "HIGH", "MEDIUM", "LOW"]
-)
+    )
 
-if risk_filter == "ALL":
+    if risk_filter == "ALL":
     filtered_df = incident_df.copy()
-else:
+    else:
     filtered_df = incident_df[
         incident_df["Risk"] == risk_filter
     ]
