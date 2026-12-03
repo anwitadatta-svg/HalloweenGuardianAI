@@ -478,10 +478,10 @@ if not incidents.empty:
     )
 
     if risk_filter == "ALL":
-    filtered_df = incident_df.copy()
+        filtered_df = incident_df.copy()
     else:
-    filtered_df = incident_df[
-        incident_df["Risk"] == risk_filter
+        filtered_df = incident_df[
+            incident_df["Risk"] == risk_filter
     ]
 
     st.dataframe(
