@@ -50,6 +50,14 @@ streamlit run app.py
 
 [Click here to use Halloween Guardian AI](https://bn3edyldc3senqyre4yhnn.streamlit.app)
 
+🚀 Live Application
+
+Try HalloweenGuardianAI here:
+
+🌐 "Launch HalloweenGuardianAI" (https://bn3edyldc3senqyre4yhnn.streamlit.app/)
+
+The application is deployed using Streamlit and is accessible online.
+
 The application demonstrates sensor monitoring and incident analysis using simulated sensor readings.
 
 ⚠️ Disclaimer
